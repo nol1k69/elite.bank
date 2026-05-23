@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Elite Bank — Sign In</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+
+    <!-- Основной контейнер, который выравнивает всё по центру -->
+    <main class="login-wrapper">
+        
+        <!-- Стеклянная карточка авторизации (Glassmorphism) -->
+        <div class="auth-card">
+            
+            <!-- Логотип банка -->
+            <div class="auth-logo">ELITE<span>BANK</span></div>
+            
+            <h2>Sign In</h2>
+            <p class="auth-subtitle">Access your premium digital banking account</p>
+
+            <!-- Форма ввода данных -->
+        <!-- Форма ввода данных. При отправке перекинет на glavnaya.html -->
+<form action="glavnaya.html" method="get" class="auth-form">
+    
+    <!-- Поле ИНН / ID -->
+    <div class="input-group">
+        <label for="inn-field">INN / ID Number</label>
+        <input type="text" id="inn-field" placeholder="Enter your 14-digit INN" required autocomplete="off">
+    </div>
+
+    <!-- Поле Пароля -->
+    <div class="input-group">
+        <label for="pass-field">Password</label>
+        <input type="password" id="pass-field" placeholder="••••••••" required>
+    </div>
+
+    <!-- Кнопка отправки формы (Теперь она автоматически выполняет переход) -->
+    <button type="submit" class="submit-auth-btn">
+        Sign In
+    </button>
+
+</form>
+
+        </div>
+    </main>
+
+</body>
+</html>
